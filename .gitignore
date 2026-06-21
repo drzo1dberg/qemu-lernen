@@ -1,0 +1,20 @@
+# Maschinen-spezifische Konfiguration, kein Inhalt fuers Repo.
+config.env
+
+# VM-Artefakte: Images, Firmware-Vars, Medien, Logs gehoeren nicht nach GitHub.
+*.qcow2
+*.raw
+*.img
+*.iso
+*.iso.*
+*_VARS*.fd
+isos/
+iso/
+vms/
+*.log
+
+# Editor- und Werkzeug-Zustand (lokal, nicht teilbar).
+.claude/settings.local.json
+*.swp
+*~
+.DS_Store
